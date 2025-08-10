@@ -1,0 +1,122 @@
+{
+    "themeName": "AI Modern Dark",
+    "description": "A design system inspired by the clean, modern, dark aesthetic of OpenAI and ChatGPT websites.",
+    "colorPalette": {
+      "mainBackground": {
+        "hex": "#0D0D0D",
+        "tailwind": "bg-gray-950",
+        "description": "The darkest color, used for the main content area background."
+      },
+      "sidebarBackground": {
+        "hex": "#171717",
+        "tailwind": "bg-gray-900",
+        "description": "A slightly lighter gray for side panels and primary UI surfaces."
+      },
+      "cardBackground": {
+        "hex": "#212121",
+        "tailwind": "bg-gray-800",
+        "description": "Used for floating elements like modals or cards to give them depth."
+      },
+      "primaryText": {
+        "hex": "#F5F5F5",
+        "tailwind": "text-neutral-100",
+        "description": "Off-white for all primary headings and body copy. Avoid pure white."
+      },
+      "secondaryText": {
+        "hex": "#A3A3A3",
+        "tailwind": "text-neutral-400",
+        "description": "For less important text, labels, placeholders, and disabled states."
+      },
+      "border": {
+        "hex": "#262626",
+        "tailwind": "border-neutral-800",
+        "description": "Subtle lines to separate UI elements."
+      },
+      "accent": {
+        "hex": "#3B82F6",
+        "tailwind": "bg-blue-600",
+        "description": "Vibrant blue for primary buttons, active states, and focus rings."
+      },
+      "accentHover": {
+        "hex": "#2563EB",
+        "tailwind": "hover:bg-blue-700",
+        "description": "A slightly darker shade for hover states on primary accent elements."
+      },
+      "interactiveSubtle": {
+        "hex": "#383838",
+        "tailwind": "bg-neutral-700",
+        "description": "Background for secondary buttons or list items on hover/focus."
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "name": "Inter",
+        "fallback": "sans-serif",
+        "source": "Google Fonts"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semiBold": 600
+      },
+      "typeScale": [
+        { "name": "xs", "size": "12px", "tailwind": "text-xs" },
+        { "name": "sm", "size": "14px", "tailwind": "text-sm" },
+        { "name": "base", "size": "16px", "tailwind": "text-base" },
+        { "name": "lg", "size": "18px", "tailwind": "text-lg" },
+        { "name": "xl", "size": "20px", "tailwind": "text-xl" },
+        { "name": "2xl", "size": "24px", "tailwind": "text-2xl" }
+      ]
+    },
+    "layout": {
+      "spacingUnit": "4px",
+      "borderRadius": {
+        "default": "8px",
+        "tailwind": "rounded-lg"
+      },
+      "core": "A fixed sidebar on the left (e.g., w-72) with a main content area taking the remaining space."
+    },
+    "icons": {
+      "recommendation": "Lucide React",
+      "style": "Clean, consistent, line-art style."
+    },
+    "components": {
+      "button": {
+        "primary": {
+          "description": "For the most important actions, like 'Submit' or 'Create'.",
+          "tailwindClasses": "bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-75 transition-colors"
+        },
+        "secondary": {
+          "description": "For secondary actions, like 'Cancel' or navigation items.",
+          "tailwindClasses": "flex items-center gap-2 text-neutral-100 bg-transparent hover:bg-neutral-800 p-2 rounded-lg transition-colors"
+        },
+        "icon": {
+          "description": "A button that only contains an icon.",
+          "tailwindClasses": "text-neutral-400 hover:text-neutral-100 hover:bg-neutral-800 p-2 rounded-full transition-colors"
+        }
+      },
+      "input": {
+        "default": {
+          "description": "Standard text input field.",
+          "tailwindClasses": "w-full bg-gray-900 border border-neutral-700 text-neutral-100 text-base rounded-lg py-2 px-4 focus:ring-2 focus:ring-blue-600 focus:border-transparent focus:outline-none"
+        },
+        "mainPrompt": {
+          "description": "The large, central input field like ChatGPT's 'Ask anything'.",
+          "tailwindClasses": "w-full bg-gray-900 border border-neutral-700 text-neutral-100 text-base rounded-full py-3 px-6 focus:ring-2 focus:ring-blue-600 focus:outline-none"
+        }
+      },
+      "modal": {
+        "description": "A floating dialog box.",
+        "tailwindClasses": "bg-gray-800 rounded-xl shadow-2xl border border-neutral-700 p-6"
+      },
+      "card": {
+        "description": "A container for a piece of content.",
+        "tailwindClasses": "bg-gray-900 border border-neutral-800 rounded-lg p-4"
+      },
+      "sidebarListItem": {
+        "description": "An item in a navigation list, typically in the sidebar.",
+        "tailwindClasses": "flex items-center w-full text-left p-2 text-sm text-neutral-200 rounded-md hover:bg-neutral-800 transition-colors"
+      }
+    }
+  }
+  
